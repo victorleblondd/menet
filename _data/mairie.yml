@@ -1,0 +1,37 @@
+# Coordonnées et horaires de la mairie — utilisés dans l'en-tête, le pied de page et les pages.
+# Modifier ici une seule fois : tout le site se met à jour.
+# Sources : fiche « Infos pratiques » publiée par la mairie (juin 2026 : adresse, téléphone, courriel),
+# site actuel de la commune (menet.fr : horaires d'ouverture au public, mentions légales) et annuaire
+# de l'administration Service-Public (fiche « Mairie - Menet », modifiée le 19 novembre 2026).
+# Horaires : ceux du site de la commune, qui précise que le mercredi matin est en télétravail.
+# L'annuaire Service-Public indique aussi une ouverture le mercredi, de 9 h à 12 h : à confirmer avec la mairie.
+# Courriel : l'annuaire Service-Public donne secretariat@menet.fr ; la mairie publie mairie.menet@orange.fr :
+# à confirmer avec la mairie.
+
+nom: "Mairie de Menet"
+adresse_ligne1: "1 rue des Écoles"
+adresse_ligne2: "15400 Menet"
+telephone: "04 71 78 30 69"
+telephone_lien: "+33471783069"
+email: "mairie.menet@orange.fr"
+
+# Horaires d'ouverture au public du secrétariat de mairie
+horaires_court: "le lundi, le mardi, le jeudi et le vendredi, de 9 h à 12 h, et le lundi et le vendredi, de 14 h 30 à 16 h 30"
+horaires_note: "Fermée au public le mercredi, le samedi et le dimanche."
+horaires:
+  - jour: Lundi
+    matin: "9 h – 12 h"
+    apres_midi: "14 h 30 – 16 h 30"
+  - jour: Mardi
+    matin: "9 h – 12 h"
+  - jour: Mercredi
+    ferme: true
+  - jour: Jeudi
+    matin: "9 h – 12 h"
+  - jour: Vendredi
+    matin: "9 h – 12 h"
+    apres_midi: "14 h 30 – 16 h 30"
+  - jour: Samedi
+    ferme: true
+  - jour: Dimanche
+    ferme: true

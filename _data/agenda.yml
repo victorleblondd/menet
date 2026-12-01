@@ -1,0 +1,31 @@
+# =====================================================================
+#  AGENDA : LES PROCHAINS RENDEZ-VOUS
+#  Dans l'ordre chronologique (le plus proche en haut).
+#  Un rendez-vous disparaît tout seul du site le lendemain de son dernier jour.
+#  La rubrique « À ne pas manquer » de l'accueil n'apparaît que s'il y a des rendez-vous à venir.
+#
+#  - date: "AAAA-MM-JJ"          premier jour
+#    fin: "AAAA-MM-JJ"           facultatif : dernier jour (si plusieurs jours)
+#    quand: "Samedi 17 octobre"  la date, telle qu'elle s'affiche
+#    heure: "14 h"               facultatif
+#    titre: "Nom du rendez-vous"
+#    detail: "Une phrase."       facultatif
+#    lieu: "Salle Saint-Pierre"  facultatif
+#    lien: "/vie-locale/"        facultatif : page du site qui en parle
+#
+#  Rendez-vous annoncés par la commune au 1er décembre 2026 (site actuel de la commune, 26 novembre 2026).
+#  Quand la liste est vide, la remplacer par [] (sans tiret).
+# =====================================================================
+
+- date: "2026-12-03"
+  quand: "Jeudi 3 décembre"
+  heure: "14 h 30"
+  titre: "Atelier de taille des rosiers"
+  detail: "Se munir de gants, d'un sécateur et d'un gilet fluorescent."
+  lieu: "Au Couvent"
+
+- date: "2026-12-05"
+  quand: "Samedi 5 décembre"
+  heure: "à partir de 10 h"
+  titre: "Téléthon"
+  detail: "À 10 h, boutique du cœur, concours de lancer de pantoufles et illuminations des 40 ans ; à 19 h, buvette et pesée du jambon ; à 20 h, repas à la salle Saint-Pierre ; à 21 h, tirage de la tombola."

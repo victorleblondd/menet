@@ -1,0 +1,185 @@
+---
+title: "Vie pratique"
+permalink: /vie-pratique/
+chapo: "Urgences et santé, eau potable, déchets, agence postale, école, transport et fibre optique : les informations utiles au quotidien."
+description: "Vie pratique à Menet : numéros d'urgence, pharmacie de Riom-ès-Montagnes, eau potable et sécheresse, collecte des déchets et déchetterie, agence postale et bibliothèque, école du regroupement Menet – Valette, collège, transport à la demande et fibre optique."
+---
+{%- assign m = site.data.mairie -%}
+{%- assign s = site.data.secheresse -%}
+<nav class="sommaire" aria-label="Sur cette page">
+  <ul>
+    <li><a href="#sante">Urgences et santé</a></li>
+    <li><a href="#eau">Eau potable</a></li>
+    {%- if s.actif %}
+    <li><a href="#secheresse">Sécheresse</a></li>
+    {%- endif %}
+    <li><a href="#dechets">Déchets</a></li>
+    <li><a href="#poste">Agence postale</a></li>
+    <li><a href="#ecole">École et collège</a></li>
+    <li><a href="#transport">Transport</a></li>
+    <li><a href="#fibre">Fibre optique</a></li>
+  </ul>
+</nav>
+
+<section class="bloc" id="sante" aria-labelledby="titre-sante">
+  <h2 id="titre-sante" class="titre-decore">Urgences et santé</h2>
+  <ul class="urgences" aria-label="Numéros d'urgence">
+    <li><a href="tel:112"><span class="urgence-numero">112</span><span>Appel d'urgence européen</span></a></li>
+    <li><a href="tel:15"><span class="urgence-numero">15</span><span>SAMU</span></a></li>
+    <li><a href="tel:18"><span class="urgence-numero">18</span><span>Pompiers</span></a></li>
+    <li><a href="tel:17"><span class="urgence-numero">17</span><span>Gendarmerie</span></a></li>
+  </ul>
+  <div class="grille-3">
+    <div class="panneau">
+      <h3>Pharmacie Santé et Montagnes</h3>
+      <p>À Riom-ès-Montagnes, du lundi au samedi, de 9 h à 12 h et de 14 h à 19 h.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>1 place du Monument, 15400 Riom-ès-Montagnes</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471780086">04 71 78 00 86</a></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Médecins et professionnels de santé</h3>
+      <p>Les cabinets médicaux les plus proches se trouvent à Riom-ès-Montagnes, à environ sept kilomètres. Pour trouver un professionnel de santé, consultez l'<a href="https://annuairesante.ameli.fr/" rel="noopener">annuaire santé de l'Assurance maladie</a>.</p>
+      <p>La nuit, le week-end et les jours fériés, appelez le 15.</p>
+    </div>
+    <div class="panneau">
+      <h3>Autres numéros utiles</h3>
+      <ul class="liste-simple">
+        <li><a href="tel:3237"><strong>3237</strong></a> : pharmacie de garde</li>
+        <li><a href="tel:114"><strong>114</strong></a> : urgence par SMS, pour les personnes sourdes ou malentendantes</li>
+        <li><a href="tel:+33472116911"><strong>04 72 11 69 11</strong></a> : centre antipoison de Lyon</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="eau" aria-labelledby="titre-eau">
+  <h2 id="titre-eau" class="titre-decore">Eau potable</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Pour l'alimentation en eau potable, la commune est membre de deux syndicats : le syndicat intercommunal des eaux de la Sumène et le syndicat intercommunal de distribution rurale des eaux du Font Marilhou.</p>
+      <p>Une fuite sur le réseau, une coupure ou une eau trouble ? Prévenez la mairie au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>. Les coupures d'eau sont annoncées dans les <a href="{{ '/infos-alertes/' | relative_url }}">Infos &amp; Alertes</a>.</p>
+    </div>
+    <div class="panneau{% if s.actif %} panneau--alerte{% else %} panneau--info{% endif %}">
+      <h3>Sécheresse et usages de l'eau</h3>
+      {%- if s.actif %}
+      <p>Menet est placée au <strong>{{ s.niveau_libelle }}</strong> sécheresse ({{ s.arrete }}).</p>
+      <p><a class="lien-fleche" href="#secheresse">Les mesures en vigueur{% include icone.html nom="fleche" %}</a></p>
+      {%- else %}
+      <p>Aucune restriction des usages de l'eau n'est en vigueur pour la commune. En période de sécheresse, le préfet peut limiter l'arrosage, le remplissage des piscines ou le lavage des véhicules : la mairie en informe les habitants.</p>
+      <p>Les mesures applicables à votre adresse : <a href="https://vigieau.gouv.fr/" rel="noopener"><strong>vigieau.gouv.fr</strong></a>, le site officiel de l'État.</p>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+
+{%- if s.actif %}
+<section class="bloc" id="secheresse" aria-labelledby="titre-secheresse">
+  <h2 id="titre-secheresse" class="titre-decore">Sécheresse : restrictions des usages de l'eau</h2>
+  <div class="panneau panneau--alerte">
+    <p class="mise-en-avant">Menet est placée au {{ s.niveau_libelle }} sécheresse ({{ s.arrete }}).</p>
+    <p>Les restrictions peuvent évoluer. Toutes les mesures qui s'appliquent à votre adresse sont détaillées sur <a href="https://vigieau.gouv.fr/" rel="noopener">vigieau.gouv.fr</a>, le site officiel de l'État. Plus d'informations sur <a href="https://www.cantal.gouv.fr" rel="noopener">cantal.gouv.fr</a>.</p>
+  </div>
+</section>
+{%- endif %}
+
+<section class="bloc" id="dechets" aria-labelledby="titre-dechets">
+  <h2 id="titre-dechets" class="titre-decore">Déchets</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Les ordures ménagères sont ramassées <strong>tous les lundis matin</strong> ; pendant l'été, un second passage a lieu le mercredi ou le jeudi.</p>
+      <p>Les conteneurs de tri, près du cimetière, reçoivent les emballages (bouteilles et flacons en plastique, cartonnettes, briques alimentaires, boîtes de conserve, canettes), le verre (bouteilles, bocaux et pots, sans couvercle) et les papiers. Les piles se déposent dans les bacs de collecte des grandes surfaces, à Riom-ès-Montagnes.</p>
+      <p><strong>Encombrants :</strong> la commune organise un ramassage le dernier lundi de chaque mois. Inscrivez-vous auprès de la mairie.</p>
+      <p>Vieux meubles, ferraille, bois, appareils électriques, gravats, huiles de vidange, cartons, vêtements, déchets verts : direction la déchetterie du Pays Gentiane, à Riom-ès-Montagnes.</p>
+    </div>
+    <div class="panneau">
+      <h3>Déchetterie du Pays Gentiane</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>Lieu-dit Roche Haute<br>15400 Riom-ès-Montagnes</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471783583">04 71 78 35 83</a></p>
+        <p>{% include icone.html nom="horloge" %}<span>Du lundi au samedi, 9 h – 12 h (10 h – 12 h le lundi) et 14 h – 17 h</span></p>
+      </div>
+      <p class="note">Horaires indiqués par la commune : en cas de doute, appelez la déchetterie avant de vous déplacer.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="poste" aria-labelledby="titre-poste">
+  <h2 id="titre-poste" class="titre-decore">Agence postale et bibliothèque</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>L'agence postale communale se trouve dans l'aile droite de la salle Saint-Pierre. Vous pouvez y acheter des timbres, des enveloppes « Prêt-à-poster » et des emballages, envoyer lettres et colis en France et à l'étranger, retirer vos lettres recommandées et vos colis, et effectuer des opérations de dépannage sur votre compte postal ou d'épargne (retraits d'espèces limités à 350 €).</p>
+      <p>Dans les mêmes locaux, la <strong>bibliothèque municipale</strong> prête gratuitement des livres, renouvelés par la Médiathèque départementale du Cantal.</p>
+    </div>
+    <div class="panneau">
+      <h3>Agence postale communale</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>Salle Saint-Pierre, aile droite<br>15400 Menet</span></p>
+        <p>{% include icone.html nom="horloge" %}<span>Du mardi au samedi, 9 h – 12 h</span></p>
+      </div>
+      <p class="note">Levée du courrier à 12 h.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="ecole" aria-labelledby="titre-ecole">
+  <h2 id="titre-ecole" class="titre-decore">École et collège</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Menet et Valette forment un regroupement pédagogique intercommunal (RPI). L'école de Menet accueille les élèves de maternelle, de CP et de CE1 ; ceux de CE2 et de CM vont à l'école de Valette. La commune assure la restauration scolaire et publie les menus de la cantine.</p>
+      <p>Le collège public le plus proche est à Riom-ès-Montagnes. Pour une inscription, renseignez-vous auprès de la mairie ou de l'école.</p>
+    </div>
+    <div class="pile">
+      <div class="panneau">
+        <h3>École de Menet</h3>
+        <div class="coordonnees">
+          <p>{% include icone.html nom="lieu" %}<span>3 rue des Écoles<br>15400 Menet</span></p>
+          <p>{% include icone.html nom="telephone" %}<a href="tel:+33471783060">04 71 78 30 60</a></p>
+        </div>
+      </div>
+      <div class="panneau">
+        <h3>École élémentaire de Valette</h3>
+        <div class="coordonnees">
+          <p>{% include icone.html nom="lieu" %}<span>10 rue des Écoliers<br>15400 Valette</span></p>
+          <p>{% include icone.html nom="telephone" %}<a href="tel:+33471406530">04 71 40 65 30</a></p>
+        </div>
+      </div>
+      <div class="panneau">
+        <h3>Collège Georges-Bataille</h3>
+        <div class="coordonnees">
+          <p>{% include icone.html nom="lieu" %}<span>5 rue du 8-Mai-1945<br>15400 Riom-ès-Montagnes</span></p>
+          <p>{% include icone.html nom="telephone" %}<a href="tel:+33471780504">04 71 78 05 04</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="transport" aria-labelledby="titre-transport">
+  <h2 id="titre-transport" class="titre-decore">Transport à la demande</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>La communauté de communes du Pays Gentiane organise un service de transport à la demande. Le déplacement se réserve auprès du transporteur, au plus tard la veille avant 18 h.</p>
+      <p>Jours de fonctionnement, transporteur et tarifs : un document d'information est disponible à la mairie.</p>
+    </div>
+    <div class="panneau panneau--info">
+      <h3>Renseignements</h3>
+      <p>Auprès de la mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>, ou de France Services, à Riom-ès-Montagnes, au <a href="tel:+33471782950">04 71 78 29 50</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="fibre" aria-labelledby="titre-fibre">
+  <h2 id="titre-fibre" class="titre-decore">Fibre optique</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Le réseau public de fibre optique d'Auvergne Très Haut Débit, porté par la Région Auvergne-Rhône-Alpes, dessert le Cantal. Pour savoir si votre logement peut être raccordé, consultez la carte de la fibre, puis contactez l'opérateur de votre choix : il s'occupe des démarches.</p>
+      <p><a class="lien-fleche" href="https://www.auvergne-numerique.fr/carte-fibre-v2/" rel="noopener">La carte de la fibre d'Auvergne Numérique{% include icone.html nom="externe" %}</a></p>
+    </div>
+    <div class="panneau panneau--accent">
+      <h3>Adresse refusée par l'opérateur ?</h3>
+      <p>Sur la carte de la fibre, repérez votre maison, cliquez sur son point, puis sur « + infos », et notez la référence qui commence par <strong>IMB/</strong> : donnez-la à l'opérateur, en précisant que l'adresse enregistrée est inexacte.</p>
+    </div>
+  </div>
+</section>

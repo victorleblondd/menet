@@ -1,0 +1,46 @@
+# Conseil municipal élu le 15 mars 2026 (quinze conseillers, liste « Agir pour Menet et son avenir »).
+# Sources : Répertoire national des élus (ministère de l'Intérieur), version du 20 novembre 2026,
+# et résultats officiels des élections municipales de 2026 (ministère de l'Intérieur).
+# Le maire et les adjoints sont en fonction depuis le 20 mars 2026 (Répertoire national des élus).
+# Les noms de famille sont écrits comme dans ces sources (en majuscules, sans accents) : à confirmer avec la mairie.
+
+election: "15 mars 2026"
+installation: "20 mars 2026"
+
+maire:
+  nom: "Jean-Louis Marandon"
+  fonction: "Maire"
+
+adjoints:
+  - nom: "Christian Floret"
+    fonction: "1er adjoint"
+  - nom: "Sylvie Celle"
+    fonction: "2e adjointe"
+  - nom: "François Boutin-Raymond"
+    fonction: "3e adjoint"
+  - nom: "Nathalie Gandilhon"
+    fonction: "4e adjointe"
+
+# Ordre alphabétique
+conseillers:
+  - "Fabienne Amblard"
+  - "Christelle Chauliac"
+  - "Laurent Festas"
+  - "Christian Garcelon"
+  - "Laurent Jamot"
+  - "Anaïs Seroude"
+  - "Pierre Taguet"
+  - "Sophie Tourette"
+  - "Lisa Trentin"
+  - "Jean-François Vaissiere"
+
+# Les séances du conseil municipal (la plus récente en haut), à partir des avis de la mairie.
+# Aucune séance à venir n'est annoncée : la liste est vide ([]).
+#
+# Modèle (remplacer la ligne [] par une ou plusieurs séances) :
+#   - date: "AAAA-MM-JJ"
+#     quand: "Vendredi 11 décembre 2026 à 20 h"
+#     ordre_du_jour:
+#       - "Premier point"
+#       - "Deuxième point"
+seances: []

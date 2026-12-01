@@ -1,0 +1,47 @@
+# =====================================================================
+#  INFOS & ALERTES DE LA MAIRIE
+#  La publication la plus récente se place TOUT EN HAUT de la liste.
+#
+#  Ajouter un avis en PDF :
+#    1. Déposer le fichier PDF dans le dossier  documents/infos-alertes/
+#       Nom conseillé : AAAA-MM-JJ-sujet-court.pdf  (sans accents ni espaces)
+#       (ou ajouter son adresse dans outils/fichiers-a-recuperer.txt : voir README.md)
+#    2. Copier le modèle ci-dessous tout en haut de la liste, puis le remplir.
+#
+#  - date: "AAAA-MM-JJ"               date de l'avis
+#    heure: "HH:MM"                   facultatif
+#    type: alerte                     alerte (rouge) ou info (bleu)
+#    theme: eau                       eau, travaux, vie (services et vie locale)
+#    titre: "Titre de l'avis"
+#    resume: "Une ou deux phrases qui disent l'essentiel."
+#    pdf: "AAAA-MM-JJ-sujet-court.pdf"    facultatif : nom exact du fichier déposé
+#    bandeau_jusquau: "AAAA-MM-JJ"    facultatif : bandeau rouge sur l'accueil
+#                                     jusqu'à cette date incluse (alertes)
+#    lien: "/conseil-municipal/"      facultatif : page du site à ouvrir
+#    lien_texte: "Texte du lien"      (avec « lien »)
+#
+#  Champ facultatif « texte » : le texte complet de l'avis (version lisible
+#  sans ouvrir le PDF). Les avis sans PDF affichent ce texte.
+#
+#  Situation au 1er décembre 2026 : les deux avis publiés par la mairie le 26 novembre 2026.
+# =====================================================================
+
+- date: "2026-11-26"
+  heure: "12:28"
+  type: alerte
+  theme: eau
+  titre: "Coupure d'eau rue du Lac"
+  resume: "Le jeudi 26 novembre au matin, la canalisation d'eau a été endommagée lors de travaux rue du Lac – La Grangeoune : l'eau est coupée dans ce quartier."
+
+- date: "2026-11-26"
+  type: info
+  theme: vie
+  titre: "Un pavillon T4 à louer à l'écoquartier – Quartier des Fleurs"
+  resume: "À partir du 1er février 2027, Cantal Habitat loue un pavillon neuf de plain-pied à l'écoquartier – Quartier des Fleurs, à partir de 642 € hors charges."
+  lien: "/vie-locale/#habiter"
+  lien_texte: "Habiter à Menet"
+  texte: |
+    <p>Un pavillon neuf de plain-pied de quatre pièces, de 87 m² habitables, sera à louer à partir du 1<sup>er</sup> février 2027 : un séjour de 29 m², une cuisine ouverte de 8 m², trois chambres avec placard, une salle d'eau et des toilettes séparées, un garage de 18 m² et un cellier, sur un terrain d'environ 835 m².</p>
+    <p>Chauffage par pompe à chaleur air-eau et plancher chauffant, cuve de récupération des eaux de pluie. Le logement est accessible aux personnes à mobilité réduite.</p>
+    <p>Loyer à partir de 642 € hors charges ; provision sur charges : 60 €.</p>
+    <p>Renseignements : Cantal Habitat, l'office public de l'habitat du Cantal, au <a href="tel:+33471482016">04 71 48 20 16</a>.</p>
